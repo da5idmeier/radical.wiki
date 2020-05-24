@@ -10,3 +10,35 @@ this is founded in some ideas i have been thinking through:
 my lifestyle is one of a nomad, it always has been. since i left high school i have not stopped moving, exploring both the planet earth and its inhabitants - and i would love to continue this until i am no longer a part of this physical reality. i also find myself yearning for access to technology and information, in a way that has never seemed available even in 2020.
 
 *my exploration of human-computer interactions are founded in the ideas of allowing humans the mobility and freedom to explore their physical reality, their natural world while allowing them to access technology and information of the digital reality.*
+
+***
+
+eventually i will organize the entire repo here but for now assume it's model is that of *brain dump*.
+
+***
+
+## where to start? 
+
+it is currently 24/05/2020 - i have access to the following HMDs for exploration: 
+- magic leap ML ONE
+- microsoft hololens v1/v2 (unavailable atm)
+- oculus rift s
+- oculus quest
+
+currently there are (2) major **game engines** supporting these HMDs, *unreal engine* and the *unity engine*. each have their own advantages/disadvantages but both are accessible to programmers and even non-programmers (see Unreal's Blueprint engine and Unity has more educational resources online than just about any other piece of software i have come across.) 
+
+due to the need to only explore, i won't be writing a game engine, or any libraries to interact with the HMDs themselves yet. exploration requires quick hacks to implement ideas that may or may not make sense yet to implement. though i did come across someone on twitter writing a bunch of HAL/drivers for hmds: [OpenHMD](http://www.openhmd.net/) - i imagine when **radical_hmd** is at a point where my camera system is being fed back to a mid-plane i would love to get in touch with this project to see if they can assist in the driver development. love what they're doing. (if you have some extra scratch, they have a donation link at the bottom of their page. as i was writing this i just donated $100 just because. when you find someone that shares your philosophy it's important to support them if you can.) 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
