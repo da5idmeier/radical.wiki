@@ -4,7 +4,7 @@ it is currently 24/05/2020.
 
 let me explain a few things. 
 
-**radical_hmd** is the project name for the focus on making an open / freely available pair of head mounted displays for use with immersive experiences designed by humans, for humans. as opposed to designing for corporate interests, or business models. there is a stark contrast. the 3 engineering principles i subscribe to are to design to help humans feel: *safe*, *connected*, and *empowered*. this may start to sound like a mantra over time because i write it down a lot. it's important. 
+**radical_hmd** is the project name for the focus on making an open-source pair of head mounted displays for use with immersive experiences designed by humans, for humans. as opposed to designing for corporate interests, or business models. there is a stark contrast. the 3 engineering principles i subscribe to are to design to help humans feel: *safe*, *connected*, and *empowered*. this may start to sound like a mantra over time because i write it down a lot. it's important. 
 
 we are currently in the midst of a global pandemic, it would be silly not to mention it, and i do mostly for posterity. i remain hopeful most of us will come out the other side of this with a much clearer sense of purpose in our physical reality, hopefully with a much deeper appreciation for our natural world. 
 
