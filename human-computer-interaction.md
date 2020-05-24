@@ -29,9 +29,22 @@ currently there are (2) major **game engines** supporting these HMDs, *unreal en
 
 due to the need to only explore, i won't be writing a game engine, or any libraries to interact with the HMDs themselves yet. exploration requires quick hacks to implement ideas that may or may not make sense yet to implement. though i did come across someone on twitter writing a bunch of HAL/drivers for hmds: [OpenHMD](http://www.openhmd.net/) - i imagine when **radical_hmd** is at a point where my camera system is being fed back to a mid-plane i would love to get in touch with this project to see if they can assist in the driver development. love what they're doing. (if you have some extra scratch, they have a donation link at the bottom of their page. as i was writing this i just donated $100 just because. when you find someone that shares your philosophy it's important to support them if you can.) 
 
+## exploration
 
+my naive thoughts atm are to focus on my frustration with modern peripherals (keyboard/mouse/display) - i call these unnatural interfaces. so how to resolve this? well you build more **natural interfaces** of course. 
 
+*natural interfaces are the idea of using the biology humans inherently have access to, to interact with computers.*
 
+examples include:
+- voice (input)
+- gestures (input) 
+- eyes (input)
+- gaze
+- posture
+
+so let's create some ways we can explore *human-computer interactions* using *natural interfaces.*
+
+### proof of concepts
 
 
 
