@@ -44,7 +44,10 @@ examples include:
 
 so let's create some ways we can explore *human-computer interactions* using *natural interfaces.*
 
-### proof of concepts
+## proof of concepts
+
+### using the HMD as a display
+this is by far the easiest test because as of 24/05/2020 there are many available software packages that will allow you to open a 2D frame inside an HMD and map your desktop environment / window manager to it. i will start by locating all the available pieces of software for my available HMDs and try them out (will document findings in a wiki entry.) 
 
 
 
